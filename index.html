@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Art Gallery</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Art Gallery</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#artists">Artists</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Creative Digital Art</h1>
+            <p>Explore modern artworks and creative designs from talented artists.</p>
+
+            <button>Explore Gallery</button>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filter-section">
+        <h2>Art Collection</h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="abstract">Abstract</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="modern">Modern</button>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+
+        <!-- Card 1 -->
+        <div class="gallery-item abstract">
+            <img src="images/art1.jpg" alt="Artwork">
+
+            <div class="gallery-info">
+                <h3>Color Fusion</h3>
+                <p>By Emma</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="gallery-item nature">
+            <img src="images/art2.jpg" alt="Artwork">
+
+            <div class="gallery-info">
+                <h3>Nature Beauty</h3>
+                <p>By Noah</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="gallery-item modern">
+            <img src="images/art3.jpg" alt="Artwork">
+
+            <div class="gallery-info">
+                <h3>Modern Vision</h3>
+                <p>By Olivia</p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="gallery-item abstract">
+            <img src="images/art4.jpg" alt="Artwork">
+
+            <div class="gallery-info">
+                <h3>Dream Colors</h3>
+                <p>By Sophia</p>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="gallery-item nature">
+            <img src="images/art5.jpg" alt="Artwork">
+
+            <div class="gallery-info">
+                <h3>Green World</h3>
+                <p>By Liam</p>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="gallery-item modern">
+            <img src="images/art6.jpg" alt="Artwork">
+
+            <div class="gallery-info">
+                <h3>Future Art</h3>
+                <p>By James</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Artists Section -->
+    <section class="artists" id="artists">
+
+        <h2>Featured Artists</h2>
+
+        <div class="artist-container">
+
+            <div class="artist-card">
+                <img src="images/artist1.jpg" alt="Artist">
+
+                <h3>Emma Watson</h3>
+
+                <p>Abstract Digital Artist</p>
+            </div>
+
+            <div class="artist-card">
+                <img src="images/artist2.jpg" alt="Artist">
+
+                <h3>Daniel Lee</h3>
+
+                <p>Modern Creative Designer</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Art Gallery | All Rights Reserved</p>
+    </footer>
+
+    <!-- Popup Modal -->
+    <div class="modal">
+
+        <span class="close-btn">&times;</span>
+
+        <img class="modal-img">
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
